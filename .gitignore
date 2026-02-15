@@ -1,0 +1,12 @@
+*~
+*.swp
+*.swo
+__pycache__/
+*.pyc
+*.pdf
+summary.txt
+ten_lowest_epi_days.txt
+total_ems_daily.txt
+total_epi_daily.txt
+sports_ems_epi_compound_daily.txt
+*.tsv.gz
